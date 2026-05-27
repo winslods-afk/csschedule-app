@@ -1,0 +1,21 @@
+# Project housekeeping
+.DS_Store
+Thumbs.db
+
+# Cloudflare / wrangler
+.dev.vars
+.wrangler/
+wrangler-secrets.txt
+
+# Editor noise
+.vscode/
+.idea/
+*.swp
+
+# Local artifacts
+*.log
+node_modules/
+
+# Sketches
+scraps/
+uploads/
